@@ -283,10 +283,10 @@ window.PORTFOLIO_CONFIG = {
       description: "Extremely basic badminton online, complete with difficutly adjustments and other ",
       category: "Game",
       url: "https://zxdr4gon.github.io/match-point/",
-      image: "images/matchpoint.webp",
-      imageSmall: "images/matchpoint-640.webp",
+      image: "images/matchpoint.png",
+      imageSmall: "images/matchpoint.png",
       imageAlt: "Checklist project page",
-      tags: ["HTML", "JavaScript"]
+      tags: ["HTML", "JavaScript", "CSS"]
     },
     {
       title: "Portfolio Site",
@@ -303,8 +303,8 @@ window.PORTFOLIO_CONFIG = {
       description: "Log time spent on your activities with this app.",
       category: "Personal project",
       url: "https://zxdr4gon.github.io/hourtrack/",
-      image: "images/hourtrack.webp",
-      imageSmall: "images/hourtrack-640.webp",
+      image: "images/stint.png",
+      imageSmall: "images/stint.png",
       imageAlt: "Hour tracking project page",
       tags: ["HTML", "JavaScript", "CSS"]
     },
@@ -313,8 +313,8 @@ window.PORTFOLIO_CONFIG = {
       description: "A simple, no-noise way to track your to-do tasklist",
       category: "Personal project",
       url: "https://zxdr4gon.github.io/checklist/",
-      image: "images/tasklist.webp",
-      imageSmall: "images/tasklist-640.webp",
+      image: "images/tasklist.png",
+      imageSmall: "images/tasklist.png",
       imageAlt: "Checklist project page",
       tags: ["HTML", "JavaScript"]
     },
