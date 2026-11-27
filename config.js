@@ -279,6 +279,16 @@ window.PORTFOLIO_CONFIG = {
       tags: ["HTML", "JavaScript", "CSS"]
     },
     {
+      title: "Badminton",
+      description: "Extremely basic badminton online, complete with difficutly adjustments and other ",
+      category: "Game",
+      url: "https://zxdr4gon.github.io/match-point/",
+      image: "images/matchpoint.webp",
+      imageSmall: "images/matchpoint-640.webp",
+      imageAlt: "Checklist project page",
+      tags: ["HTML", "JavaScript"]
+    },
+    {
       title: "Portfolio Site",
       description: "A configurable portfolio template that separates personal content and theme settings from the page layout.",
       category: "Personal project",
